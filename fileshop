@@ -1,0 +1,10 @@
+[
+  {
+    "id": "network_ping",
+    "name": "Network Traffic Mini",
+    "author": "me",
+    "version": "1.0.2",
+    "description": "Показывает текущую скорость скачивания и отдачи в КБ/с.",
+    "url": "https://raw.githubusercontent.com/YOUR_GITHUB_USER/YOUR_OVERLAY_REPO/main/widgets/network_ping.py"
+  }
+]
