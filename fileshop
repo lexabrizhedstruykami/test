@@ -6,5 +6,13 @@
     "version": "1.0.2",
     "description": "Показывает текущую скорость скачивания и отдачи в КБ/с.",
     "url": "https://raw.githubusercontent.com/lexabrizhedstruykami/test/refs/heads/main/widget1.py"
+  },
+  {
+    "id": "THEME_obsidian",
+    "name": "[THEME] obsidian theme",
+    "author": "me",
+    "version": "1",
+    "description": "a cool theme",
+    "url": "https://raw.githubusercontent.com/lexabrizhedstruykami/test/refs/heads/main/theme1"
   }
 ]
